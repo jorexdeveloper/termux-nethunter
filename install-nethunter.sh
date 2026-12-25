@@ -288,17 +288,17 @@ DISTRO_NAME="Kali NetHunter"
 PROGRAM_NAME=$(basename "${0}")
 DISTRO_REPOSITORY=termux-nethunter
 KERNEL_RELEASE=$(uname -r)
-VERSION_NAME=2026.2
+VERSION_NAME=2026.4
 
 SHASUM_CMD=sha256sum
 TRUSTED_SHASUMS=$(
 	cat <<-EOF
-		fd108959bd9252b03d1ce3d573afaef2e372e4a0f137d256ba5f92e41d62ca6e  kali-nethunter-rootfs-full-arm64.tar.xz
-		ae15b1b13ecdd399a9c7dc3ded97ab0123fd65893d51918ec012d3875bed01e9  kali-nethunter-rootfs-full-armhf.tar.xz
-		d6403a5da175df325611d23af4b92330856059c45454eced7f4cdf3ca6df2e4e  kali-nethunter-rootfs-minimal-arm64.tar.xz
-		19e3fbf28228257a2d9ec8e0bd05f0c931168941c006a313722084859dd11d1b  kali-nethunter-rootfs-minimal-armhf.tar.xz
-		2ea1c50446b9b35506c4b1cc84a731c752892baafe0dc2a1332e460c2d2a1e4e  kali-nethunter-rootfs-nano-arm64.tar.xz
-		4c9bcbdfc5fcadb12c563a2a4581c958ca7d5f51fb02698a1c7dbeb94865e543  kali-nethunter-rootfs-nano-armhf.tar.xz
+		fcebf93d546e3e0f467ead085008e7027ed1fb3bd1e4c50f01e93daa7dd8aa0f  kali-nethunter-rootfs-full-arm64.tar.xz
+		15f22c31b13ae74209aeb04139d37d19baafb6cb7bb0218ab68d773a9d1d00a5  kali-nethunter-rootfs-full-armhf.tar.xz
+		7474f62c2b90623c67ad197a95a2c769aa5d913f869e9e9e52518b45ccab5f5b  kali-nethunter-rootfs-minimal-arm64.tar.xz
+		287265f362b923cad92698c485a2c8402784166c9c7eb6c3adb3a34473bbd15d  kali-nethunter-rootfs-minimal-armhf.tar.xz
+		834f7cc80f4914a935fbf91ac49623564a913c55e5a26966243d63a24077e999  kali-nethunter-rootfs-nano-arm64.tar.xz
+		ee79c539e81fedbe63a89ce03d326f34481b0ceebec26c3e8bf70ebd9ce28ed2  kali-nethunter-rootfs-nano-armhf.tar.xz
 	EOF
 )
 
